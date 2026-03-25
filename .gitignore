@@ -1,0 +1,4 @@
+# ignorar todos os arquivos de dados
+
+*.csv
+*.json
